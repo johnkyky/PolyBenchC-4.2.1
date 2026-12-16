@@ -166,7 +166,7 @@ if((PB_KOKKOS OR PB_KOKKOS_DIR OR PB_USE_VANILLA_POLLY) AND PB_USE_POLLY)
 
       "SHELL:-mllvm -polly-acc-use-shared"
       "SHELL:-mllvm -polly-acc-use-private"
-      # "SHELL:-mllvm -polly-acc-dump-code"
+      "SHELL:-mllvm -polly-acc-dump-code"
     )
   else()
     find_package(OpenMP REQUIRED)
